@@ -1,0 +1,3 @@
+# Fuente de la camara (0 = webcam integrada, 1 = camara externa)
+# Ejemplo camara IP: http://192.168.X.X:8080/video
+0

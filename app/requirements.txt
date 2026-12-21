@@ -1,0 +1,22 @@
+# ==================
+#                      DEPENDENCIAS DEL PROYECTO
+# ==================
+# Para instalar todas las librerías necesarias ejecuta en tu terminal:
+#     pip install -r requirements.txt
+#
+# Se recomienda Python 3.10, 3.11 o 3.12 (probado y verificado en Windows).
+# ==================
+
+# 1. Visión por Computadora y Detección
+opencv-python>=4.8.0
+mediapipe>=0.10.0
+numpy>=1.24.0
+
+# 2. Interfaz Gráfica de Usuario (GUI)
+customtkinter>=5.2.0
+Pillow>=9.5.0
+
+# 3. Síntesis y Reproducción de Voz (TTS)
+pyttsx3>=2.90
+pywin32>=306; sys_platform == 'win32'
+pygame>=2.5.0

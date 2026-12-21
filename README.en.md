@@ -26,7 +26,7 @@
 The architecture combines **OpenCV** for video capture, **MediaPipe Hands** for extracting 21 anatomical hand landmarks, deterministic **geometric & trajectory rules** for classification (`clasificador.py`), offline Spanish text-to-speech via **Pyttsx3** (`senavoz.py`), and a desktop GUI built with **CustomTkinter**.
 
 > [!NOTE]
-> **Current repository status:** Contains the **final official project reports in Spanish and English (PDF)**, bilingual **SUS survey Excel files**, **technical testing files and protocols**, **verifiable CSV datasets**, and a standalone Python verification script. The application source code will be uploaded shortly into [`app/`](app/).
+> **Current repository status:** Contains the **complete application source code** in [`app/`](app/), the **final official project reports in Spanish and English (PDF)**, bilingual **SUS survey Excel files**, **technical testing files and protocols**, **verifiable CSV datasets**, and a standalone Python verification script.
 
 ---
 
@@ -71,8 +71,16 @@ KineSign/
 ├── README.md                                  # Main documentation (Spanish)
 ├── README.en.md                               # Main documentation (English)
 ├── LICENSE                                    # MIT License
-├── app/                                       # Application source code (coming soon)
-│   └── README.md
+├── app/                                       # KineSign source code (Python + CustomTkinter)
+│   ├── README.md                              # Setup and run instructions
+│   ├── main.py                                # Main desktop GUI
+│   ├── senavoz.py                             # Core engine & speech synthesis
+│   ├── clasificador.py                        # Geometric LSEC sign classifier
+│   ├── detector_palabras.py                   # Dynamic word recognition
+│   ├── requirements.txt                       # Python dependencies
+│   ├── hand_landmarker.task                   # MediaPipe Hands model
+│   ├── core/ · config/ · utils/               # Internal modules, settings & utilities
+│   └── ASSETS/                                # Alphabet images, videos & assets
 ├── docs/
 │   ├── README.md                              # Reports index (ES / EN)
 │   ├── informe_es/
@@ -131,5 +139,5 @@ python tests/verify_results.py
 
 - [x] Add the final Spanish and English PDF project reports (`docs/informe_es/` and `docs/informe_en/`).
 - [x] Update the Appendix B link in both PDFs to `https://github.com/anthony-esad/KineSign.git`.
-- [ ] Upload the application source code (`clasificador.py`, `senavoz.py`, and CustomTkinter GUI) into [`app/`](app/).
+- [x] Upload the complete application source code into [`app/`](app/).
 - [ ] Import the individual 700-trial execution logs once exported alongside the app.

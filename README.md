@@ -26,7 +26,7 @@
 El enfoque combina **OpenCV** para captura de video, **MediaPipe Hands** para la extracción de los 21 *landmarks* anatómicos por mano, reglas **geométricas y de trayectoria** para la clasificación (`clasificador.py`), síntesis de voz local en español con **Pyttsx3** (`senavoz.py`) y una interfaz gráfica en **CustomTkinter**.
 
 > [!NOTE]
-> **Estado actual del repositorio:** Contiene los **informes oficiales finales en español e inglés (PDF)**, las **encuestas SUS en Excel** (en español e inglés), los **archivos de pruebas técnicas y protocolos**, los **datos CSV verificables** y el script de verificación estadística. El código fuente de la aplicación se subirá próximamente en la carpeta [`app/`](app/).
+> **Estado actual del repositorio:** Contiene el **código fuente completo de la aplicación** en [`app/`](app/), los **informes oficiales finales en español e inglés (PDF)**, las **encuestas SUS en Excel** (en español e inglés), los **archivos de pruebas técnicas y protocolos**, los **datos CSV verificables** y el script de verificación estadística.
 
 ---
 
@@ -71,8 +71,16 @@ KineSign/
 ├── README.md                                  # Documentación principal (Español)
 ├── README.en.md                               # Main documentation (English)
 ├── LICENSE                                    # Licencia MIT
-├── app/                                       # Código fuente (próxima subida)
-│   └── README.md
+├── app/                                       # Código fuente de KineSign (Python + CustomTkinter)
+│   ├── README.md                              # Instrucciones de instalación y ejecución
+│   ├── main.py                                # Interfaz gráfica principal
+│   ├── senavoz.py                             # Motor principal y síntesis de voz
+│   ├── clasificador.py                        # Clasificador geométrico de señas (LSEC)
+│   ├── detector_palabras.py                   # Detección de palabras con movimiento
+│   ├── requirements.txt                       # Dependencias de Python
+│   ├── hand_landmarker.task                   # Modelo MediaPipe Hands
+│   ├── core/ · config/ · utils/               # Módulos internos, ajustes y utilidades
+│   └── ASSETS/                                # Imágenes del abecedario, videos y recursos
 ├── docs/
 │   ├── README.md                              # Índice de informes (ES / EN)
 │   ├── informe_es/
@@ -131,5 +139,5 @@ python tests/verify_results.py
 
 - [x] Agregar la versión final en español e inglés del informe PDF (`docs/informe_es/` y `docs/informe_en/`).
 - [x] Actualizar el enlace del Anexo B en ambos PDFs con `https://github.com/anthony-esad/KineSign.git`.
-- [ ] Subir el código fuente de la aplicación (`clasificador.py`, `senavoz.py` e interfaz CustomTkinter) en [`app/`](app/).
+- [x] Subir el código fuente completo de la aplicación en [`app/`](app/).
 - [ ] Importar los registros (*logs*) individuales de las 700 pruebas cuando se exporten desde la aplicación.
