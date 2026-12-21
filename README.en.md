@@ -26,7 +26,7 @@
 The architecture combines **OpenCV** for video capture, **MediaPipe Hands** for extracting 21 anatomical hand landmarks, deterministic **geometric & trajectory rules** for classification (`clasificador.py`), offline Spanish text-to-speech via **Pyttsx3** (`senavoz.py`), and a desktop GUI built with **CustomTkinter**.
 
 > [!NOTE]
-> **Current repository status:** This initial release includes the **official Spanish report PDF**, bilingual **SUS survey Excel workbooks** (with live formulas, statistical tests, and charts), **technical testing workbooks and protocols**, **verifiable CSV datasets**, and a standalone Python verification script. The application source code will be uploaded shortly into [`app/`](app/).
+> **Current repository status:** Contains the **final official project reports in Spanish and English (PDF)**, bilingual **SUS survey Excel files**, **technical testing files and protocols**, **verifiable CSV datasets**, and a standalone Python verification script. The application source code will be uploaded shortly into [`app/`](app/).
 
 ---
 
@@ -76,9 +76,9 @@ KineSign/
 ├── docs/
 │   ├── README.md                              # Reports index (ES / EN)
 │   ├── informe_es/
-│   │   └── KineSign_Informe_Proyecto_ES.pdf   # Full project report in SPANISH (29 pp.)
+│   │   └── KineSign_Informe_Proyecto_ES.pdf   # Final project report in SPANISH (29 pp.)
 │   └── informe_en/
-│       └── README.md                          # Placeholder for ENGLISH version
+│       └── KineSign_Project_Report_EN.pdf     # Final project report in ENGLISH (26 pp.)
 ├── surveys/                                   # SUS usability surveys (Excel)
 │   ├── README.md
 │   ├── KineSign_Encuesta_SUS_ES.xlsx          # SUS data & formulas (Spanish)
@@ -102,7 +102,8 @@ KineSign/
 
 ## 📄 Featured Files
 
-- **Project report (ES):** [`docs/informe_es/KineSign_Informe_Proyecto_ES.pdf`](docs/informe_es/KineSign_Informe_Proyecto_ES.pdf) — *Spanish edition (the English PDF will be added to [`docs/informe_en/`](docs/informe_en/)).*
+- **Project report (ES):** [`docs/informe_es/KineSign_Informe_Proyecto_ES.pdf`](docs/informe_es/KineSign_Informe_Proyecto_ES.pdf) — *Final Spanish edition (29 pages).*
+- **Project report (EN):** [`docs/informe_en/KineSign_Project_Report_EN.pdf`](docs/informe_en/KineSign_Project_Report_EN.pdf) — *Final English edition (26 pages).*
 - **SUS survey Excel workbooks (ES / EN):** [`KineSign_Encuesta_SUS_ES.xlsx`](surveys/KineSign_Encuesta_SUS_ES.xlsx) · [`KineSign_SUS_Survey_EN.xlsx`](surveys/KineSign_SUS_Survey_EN.xlsx) — raw responses (`n = 10`), SUS formula, group summary, and the 10-item questionnaire.
 - **Technical test Excel workbooks (ES / EN):** [`KineSign_Pruebas_Tecnicas_ES.xlsx`](tests/KineSign_Pruebas_Tecnicas_ES.xlsx) · [`KineSign_Technical_Tests_EN.xlsx`](tests/KineSign_Technical_Tests_EN.xlsx) — results (Table 5), environment (Table 6), and requirements (Table 4).
 
@@ -128,7 +129,7 @@ python tests/verify_results.py
 
 ## 📌 Roadmap
 
+- [x] Add the final Spanish and English PDF project reports (`docs/informe_es/` and `docs/informe_en/`).
+- [x] Update the Appendix B link in both PDFs to `https://github.com/anthony-esad/KineSign.git`.
 - [ ] Upload the application source code (`clasificador.py`, `senavoz.py`, and CustomTkinter GUI) into [`app/`](app/).
-- [ ] Add the English PDF version of the project report into [`docs/informe_en/`](docs/informe_en/).
 - [ ] Import the individual 700-trial execution logs once exported alongside the app.
-- [ ] Update the Annex B URL in the final PDF report to `https://github.com/anthony-esad/KineSign`.

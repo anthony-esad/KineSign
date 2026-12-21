@@ -26,7 +26,7 @@
 El enfoque combina **OpenCV** para captura de video, **MediaPipe Hands** para la extracción de los 21 *landmarks* anatómicos por mano, reglas **geométricas y de trayectoria** para la clasificación (`clasificador.py`), síntesis de voz local en español con **Pyttsx3** (`senavoz.py`) y una interfaz gráfica en **CustomTkinter**.
 
 > [!NOTE]
-> **Estado actual del repositorio:** Esta entrega inicial contiene la **documentación oficial en español**, las **encuestas SUS en Excel** (con fórmulas, estadísticas y gráficos en español e inglés), las **matrices y protocolos de pruebas técnicas**, los **datos CSV verificables** y el script de verificación estadística. El código fuente de la aplicación se subirá próximamente en la carpeta [`app/`](app/).
+> **Estado actual del repositorio:** Contiene los **informes oficiales finales en español e inglés (PDF)**, las **encuestas SUS en Excel** (en español e inglés), los **archivos de pruebas técnicas y protocolos**, los **datos CSV verificables** y el script de verificación estadística. El código fuente de la aplicación se subirá próximamente en la carpeta [`app/`](app/).
 
 ---
 
@@ -76,9 +76,9 @@ KineSign/
 ├── docs/
 │   ├── README.md                              # Índice de informes (ES / EN)
 │   ├── informe_es/
-│   │   └── KineSign_Informe_Proyecto_ES.pdf   # Informe completo en ESPAÑOL (29 págs.)
+│   │   └── KineSign_Informe_Proyecto_ES.pdf   # Informe final en ESPAÑOL (29 págs.)
 │   └── informe_en/
-│       └── README.md                          # Espacio reservado para versión en INGLÉS
+│       └── KineSign_Project_Report_EN.pdf     # Final report in ENGLISH (26 pp.)
 ├── surveys/                                   # Encuestas SUS en Excel
 │   ├── README.md
 │   ├── KineSign_Encuesta_SUS_ES.xlsx          # Datos y fórmulas SUS (Español)
@@ -102,7 +102,8 @@ KineSign/
 
 ## 📄 Documentos y Archivos Destacados
 
-- **Informe del proyecto (ES):** [`docs/informe_es/KineSign_Informe_Proyecto_ES.pdf`](docs/informe_es/KineSign_Informe_Proyecto_ES.pdf) — *Versión en español (la versión en inglés se agregará en [`docs/informe_en/`](docs/informe_en/)).*
+- **Informe del proyecto (ES):** [`docs/informe_es/KineSign_Informe_Proyecto_ES.pdf`](docs/informe_es/KineSign_Informe_Proyecto_ES.pdf) — *Versión final en español (29 páginas).*
+- **Informe del proyecto (EN):** [`docs/informe_en/KineSign_Project_Report_EN.pdf`](docs/informe_en/KineSign_Project_Report_EN.pdf) — *Final English version (26 pages).*
 - **Encuesta SUS en Excel (ES / EN):** [`KineSign_Encuesta_SUS_ES.xlsx`](surveys/KineSign_Encuesta_SUS_ES.xlsx) · [`KineSign_SUS_Survey_EN.xlsx`](surveys/KineSign_SUS_Survey_EN.xlsx) — respuestas originales (`n = 10`), cálculo SUS, resumen por grupo y lista de preguntas.
 - **Pruebas técnicas en Excel (ES / EN):** [`KineSign_Pruebas_Tecnicas_ES.xlsx`](tests/KineSign_Pruebas_Tecnicas_ES.xlsx) · [`KineSign_Technical_Tests_EN.xlsx`](tests/KineSign_Technical_Tests_EN.xlsx) — resultados (Tabla 5), entorno (Tabla 6) y requerimientos (Tabla 4).
 
@@ -128,7 +129,7 @@ python tests/verify_results.py
 
 ## 📌 Próximos Pasos
 
+- [x] Agregar la versión final en español e inglés del informe PDF (`docs/informe_es/` y `docs/informe_en/`).
+- [x] Actualizar el enlace del Anexo B en ambos PDFs con `https://github.com/anthony-esad/KineSign.git`.
 - [ ] Subir el código fuente de la aplicación (`clasificador.py`, `senavoz.py` e interfaz CustomTkinter) en [`app/`](app/).
-- [ ] Agregar la versión en inglés del informe PDF en [`docs/informe_en/`](docs/informe_en/).
 - [ ] Importar los registros (*logs*) individuales de las 700 pruebas cuando se exporten desde la aplicación.
-- [ ] Actualizar el enlace del Anexo B en el PDF final con la URL pública del repositorio: `https://github.com/anthony-esad/KineSign`.
