@@ -79,14 +79,14 @@ KineSign/
 │   │   └── KineSign_Informe_Proyecto_ES.pdf   # Informe completo en ESPAÑOL (29 págs.)
 │   └── informe_en/
 │       └── README.md                          # Espacio reservado para versión en INGLÉS
-├── surveys/                                   # Encuestas SUS en Excel (fórmulas y gráficos)
+├── surveys/                                   # Encuestas SUS en Excel
 │   ├── README.md
-│   ├── KineSign_Encuesta_SUS_ES.xlsx          # Libro Excel completo (Español)
-│   └── KineSign_SUS_Survey_EN.xlsx            # Full Excel workbook (English)
+│   ├── KineSign_Encuesta_SUS_ES.xlsx          # Datos y fórmulas SUS (Español)
+│   └── KineSign_SUS_Survey_EN.xlsx            # SUS data & formulas (English)
 └── tests/                                     # Pruebas técnicas, protocolos y verificación
     ├── README.md
-    ├── KineSign_Pruebas_Tecnicas_ES.xlsx      # Libro Excel pruebas técnicas (Español)
-    ├── KineSign_Technical_Tests_EN.xlsx       # Full Excel technical tests (English)
+    ├── KineSign_Pruebas_Tecnicas_ES.xlsx      # Datos de pruebas técnicas (Español)
+    ├── KineSign_Technical_Tests_EN.xlsx       # Technical test data (English)
     ├── verify_results.py                      # Script Python que verifica cálculos vs. PDF
     ├── protocols/
     │   ├── protocolo_pruebas_es.md            # Protocolo de pruebas (Español)
@@ -103,8 +103,8 @@ KineSign/
 ## 📄 Documentos y Archivos Destacados
 
 - **Informe del proyecto (ES):** [`docs/informe_es/KineSign_Informe_Proyecto_ES.pdf`](docs/informe_es/KineSign_Informe_Proyecto_ES.pdf) — *Versión en español (la versión en inglés se agregará en [`docs/informe_en/`](docs/informe_en/)).*
-- **Encuesta SUS en Excel (ES / EN):** [`KineSign_Encuesta_SUS_ES.xlsx`](surveys/KineSign_Encuesta_SUS_ES.xlsx) · [`KineSign_SUS_Survey_EN.xlsx`](surveys/KineSign_SUS_Survey_EN.xlsx) — incluyen respuestas originales, fórmulas dinámicas, IC 95 %, prueba *t*, rangos y cálculo paso a paso de **U de Mann-Whitney**, cuestionario adaptado, gráficos y plantilla vacía para futuras muestras.
-- **Pruebas técnicas en Excel (ES / EN):** [`KineSign_Pruebas_Tecnicas_ES.xlsx`](tests/KineSign_Pruebas_Tecnicas_ES.xlsx) · [`KineSign_Technical_Tests_EN.xlsx`](tests/KineSign_Technical_Tests_EN.xlsx) — incluyen lista de verificación RF/RNF, exactitud y latencia, condiciones de iluminación/distancia, pares de confusión (`M–N`, `U–V`, `A–S`), gráficos y plantilla para importar los *logs* crudos.
+- **Encuesta SUS en Excel (ES / EN):** [`KineSign_Encuesta_SUS_ES.xlsx`](surveys/KineSign_Encuesta_SUS_ES.xlsx) · [`KineSign_SUS_Survey_EN.xlsx`](surveys/KineSign_SUS_Survey_EN.xlsx) — respuestas originales (`n = 10`), cálculo SUS, resumen por grupo y lista de preguntas.
+- **Pruebas técnicas en Excel (ES / EN):** [`KineSign_Pruebas_Tecnicas_ES.xlsx`](tests/KineSign_Pruebas_Tecnicas_ES.xlsx) · [`KineSign_Technical_Tests_EN.xlsx`](tests/KineSign_Technical_Tests_EN.xlsx) — resultados (Tabla 5), entorno (Tabla 6) y requerimientos (Tabla 4).
 
 ---
 

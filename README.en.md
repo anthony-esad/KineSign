@@ -79,14 +79,14 @@ KineSign/
 │   │   └── KineSign_Informe_Proyecto_ES.pdf   # Full project report in SPANISH (29 pp.)
 │   └── informe_en/
 │       └── README.md                          # Placeholder for ENGLISH version
-├── surveys/                                   # SUS usability surveys (Excel + formulas + charts)
+├── surveys/                                   # SUS usability surveys (Excel)
 │   ├── README.md
-│   ├── KineSign_Encuesta_SUS_ES.xlsx          # Complete Excel workbook (Spanish)
-│   └── KineSign_SUS_Survey_EN.xlsx            # Complete Excel workbook (English)
+│   ├── KineSign_Encuesta_SUS_ES.xlsx          # SUS data & formulas (Spanish)
+│   └── KineSign_SUS_Survey_EN.xlsx            # SUS data & formulas (English)
 └── tests/                                     # Technical tests, protocols & verification
     ├── README.md
-    ├── KineSign_Pruebas_Tecnicas_ES.xlsx      # Technical test workbook (Spanish)
-    ├── KineSign_Technical_Tests_EN.xlsx       # Technical test workbook (English)
+    ├── KineSign_Pruebas_Tecnicas_ES.xlsx      # Technical test data (Spanish)
+    ├── KineSign_Technical_Tests_EN.xlsx       # Technical test data (English)
     ├── verify_results.py                      # Pure-Python stats & totals verifier
     ├── protocols/
     │   ├── protocolo_pruebas_es.md            # Testing protocol (Spanish)
@@ -103,8 +103,8 @@ KineSign/
 ## 📄 Featured Files
 
 - **Project report (ES):** [`docs/informe_es/KineSign_Informe_Proyecto_ES.pdf`](docs/informe_es/KineSign_Informe_Proyecto_ES.pdf) — *Spanish edition (the English PDF will be added to [`docs/informe_en/`](docs/informe_en/)).*
-- **SUS survey Excel workbooks (ES / EN):** [`KineSign_Encuesta_SUS_ES.xlsx`](surveys/KineSign_Encuesta_SUS_ES.xlsx) · [`KineSign_SUS_Survey_EN.xlsx`](surveys/KineSign_SUS_Survey_EN.xlsx) — raw responses, live SUS formulas, 95% CIs, one-sample *t*-tests, step-by-step **Mann-Whitney U** rank table, adapted questionnaire, charts, and a blank template for future samples.
-- **Technical test Excel workbooks (ES / EN):** [`KineSign_Pruebas_Tecnicas_ES.xlsx`](tests/KineSign_Pruebas_Tecnicas_ES.xlsx) · [`KineSign_Technical_Tests_EN.xlsx`](tests/KineSign_Technical_Tests_EN.xlsx) — RF/RNF checklist, accuracy & latency tables, lighting/distance evaluation, confusion pairs (`M–N`, `U–V`, `A–S`), charts, and a blank trial-log import template.
+- **SUS survey Excel workbooks (ES / EN):** [`KineSign_Encuesta_SUS_ES.xlsx`](surveys/KineSign_Encuesta_SUS_ES.xlsx) · [`KineSign_SUS_Survey_EN.xlsx`](surveys/KineSign_SUS_Survey_EN.xlsx) — raw responses (`n = 10`), SUS formula, group summary, and the 10-item questionnaire.
+- **Technical test Excel workbooks (ES / EN):** [`KineSign_Pruebas_Tecnicas_ES.xlsx`](tests/KineSign_Pruebas_Tecnicas_ES.xlsx) · [`KineSign_Technical_Tests_EN.xlsx`](tests/KineSign_Technical_Tests_EN.xlsx) — results (Table 5), environment (Table 6), and requirements (Table 4).
 
 ---
 
