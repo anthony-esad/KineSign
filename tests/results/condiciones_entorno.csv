@@ -1,0 +1,7 @@
+factor,condicion,muestra_senas,landmarks_pct,exactitud_pct,fps
+Iluminacion,Baja (< 100 lx),100,78.0,69.0,24.8
+Iluminacion,Adecuada (300-500 lx),100,99.0,90.0,26.4
+Iluminacion,Contraluz intenso (> 800 lx),100,86.0,76.0,25.9
+Distancia,Corta (0.3 m),100,94.0,84.0,26.1
+Distancia,Optima (0.5-0.8 m),100,99.0,90.0,26.4
+Distancia,Larga (1.2 m),100,82.0,73.0,26.2

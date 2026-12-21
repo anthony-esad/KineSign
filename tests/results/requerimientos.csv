@@ -1,0 +1,10 @@
+tipo,codigo,descripcion,estado
+Funcional,RF-01,Capturar video en tiempo real desde una camara web convencional mediante OpenCV.,Cumplido
+Funcional,RF-02,Detectar y rastrear los 21 landmarks de la mano utilizando MediaPipe Hands.,Cumplido
+Funcional,RF-03,"Clasificar letras del abecedario (A-Z, N~) y palabras seleccionadas de la LSEC mediante analisis geometrico.",Cumplido
+Funcional,RF-04,Mostrar el texto reconocido en pantalla y formar palabras secuenciales.,Cumplido
+Funcional,RF-05,Reproducir en voz sintetizada en espanol las palabras detectadas mediante Pyttsx3.,Cumplido
+No Funcional,RNF-01,Mantener una tasa de procesamiento fluida igual o superior a 20 FPS en un computador personal estandar.,Cumplido
+No Funcional,RNF-02,Latencia de clasificacion inferior a 150 ms por gesto estabilizado.,Cumplido
+No Funcional,RNF-03,"Interfaz grafica intuitiva, con contraste adecuado y retroalimentacion visual inmediata.",Cumplido
+No Funcional,RNF-04,Operacion completamente local sin requerir conexion a Internet ni GPU dedicada.,Cumplido
